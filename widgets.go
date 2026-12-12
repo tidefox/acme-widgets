@@ -4,7 +4,7 @@ package widgets
 import "errors"
 
 // UnitPrice is the price of one widget, in cents.
-const UnitPrice = 250
+const UnitPrice = 300
 
 // Price returns the price of qty widgets, in cents.
 func Price(qty int) (int, error) {
