@@ -1,0 +1,28 @@
+[project]
+name      = "acme-widgets"
+board     = "tidefox/3"
+base      = "origin/main"
+worktree  = "../acme-widgets-{slug}"
+max_lanes = 1
+
+[commands]
+verify  = "make verify"
+pre_pr  = "make pre-pr"
+cleanup = "make clean-worktrees"
+
+[gates]
+human = ["needs:human"]
+
+[harness]
+order = ["claude"]
+
+[deadlines]
+ci_minutes        = 15
+ci_start_minutes  = 5
+lane_turn_minutes = 20
+
+[attribution]
+enabled        = true
+trailer        = "Assisted-by"
+bots           = ["367915257+tidefox-hyperion[bot]@users.noreply.github.com"]
+human_coauthor = "Tides <156657646+tidefox@users.noreply.github.com>"
