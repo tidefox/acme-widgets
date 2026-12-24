@@ -1,5 +1,6 @@
 # Changelog
 
+- Count the widgets in an order.
 - Hyperion may run two lanes at once.
 - Merge two orders into one, adding the quantities of shared names.
 - Parse, price and print orders with several lines.

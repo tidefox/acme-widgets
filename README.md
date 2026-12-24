@@ -11,3 +11,4 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Total`: the price of an order, in cents.
 - `Receipt`: an order as aligned text, with its total.
 - `Merge`: two orders as one, with the quantities of shared names added.
+- `Count`: how many widgets an order holds.
