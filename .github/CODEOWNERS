@@ -1,0 +1,5 @@
+# Files that steer agents need the owner's approval.
+/.hyperion.toml @tidefox
+/.github/ @tidefox
+/AGENTS.md @tidefox
+/CLAUDE.md @tidefox
