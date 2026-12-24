@@ -14,3 +14,4 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Count`: how many widgets an order holds.
 - `Sorted`: a copy of an order with its lines in name order.
 - `Find`: the line of an order with a given name, and whether there is one.
+- `Without`: a copy of an order without the line of a given name.
