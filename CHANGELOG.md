@@ -1,5 +1,6 @@
 # Changelog
 
+- Merge two orders into one, adding the quantities of shared names.
 - Parse, price and print orders with several lines.
 - Take 10% off orders of 100 widgets or more.
 - Raise UnitPrice from 250 to 300 cents.
