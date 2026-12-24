@@ -1,5 +1,6 @@
 # Changelog
 
+- Parse, price and print orders with several lines.
 - Take 10% off orders of 100 widgets or more.
 - Raise UnitPrice from 250 to 300 cents.
 - Hyperion arms squash auto-merge and lets a lane run the Go checks.
