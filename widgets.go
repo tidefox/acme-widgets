@@ -6,10 +6,18 @@ import "errors"
 // UnitPrice is the price of one widget, in cents.
 const UnitPrice = 300
 
-// Price returns the price of qty widgets, in cents.
+// discountQty is the smallest order that gets 10% off.
+const discountQty = 100
+
+// Price returns the price of qty widgets, in cents. Orders of discountQty
+// widgets or more get 10% off the whole order.
 func Price(qty int) (int, error) {
 	if qty < 0 {
 		return 0, errors.New("widgets: negative quantity")
 	}
-	return qty * UnitPrice, nil
+	total := qty * UnitPrice
+	if qty >= discountQty {
+		total -= total / 10
+	}
+	return total, nil
 }
