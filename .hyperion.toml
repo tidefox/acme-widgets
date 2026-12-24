@@ -3,7 +3,7 @@ name      = "acme-widgets"
 board     = "tidefox/3"
 base      = "origin/main"
 worktree  = "../acme-widgets-{slug}"
-max_lanes = 1
+max_lanes = 2
 
 [commands]
 verify  = "make verify"
