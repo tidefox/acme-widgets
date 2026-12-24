@@ -3,3 +3,10 @@
 A burner project for trying Hyperion end to end. Nothing here matters.
 
 `make verify` runs gofmt, vet and the tests.
+
+## API
+
+- `Price`: the price of a quantity, in cents.
+- `ParseOrder`: an order from text, one item per line.
+- `Total`: the price of an order, in cents.
+- `Receipt`: an order as aligned text, with its total.
