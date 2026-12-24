@@ -9,6 +9,7 @@ max_lanes = 1
 verify  = "make verify"
 pre_pr  = "make pre-pr"
 cleanup = "make clean-worktrees"
+lane_allow = ["go test", "go vet", "gofmt -l", "gofmt -w", "make verify"]
 
 [gates]
 human = ["needs:human"]
@@ -26,3 +27,6 @@ enabled        = true
 trailer        = "Assisted-by"
 bots           = ["367915257+tidefox-hyperion[bot]@users.noreply.github.com"]
 human_coauthor = "Tides <156657646+tidefox@users.noreply.github.com>"
+
+[merge]
+auto = "squash"
