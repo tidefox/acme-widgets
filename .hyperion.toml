@@ -30,3 +30,6 @@ human_coauthor = "Tides <156657646+tidefox@users.noreply.github.com>"
 
 [merge]
 auto = "squash"
+
+[review]
+reviewers = ["tidefox"]
