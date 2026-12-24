@@ -1,5 +1,6 @@
 # Changelog
 
+- List an order's lines in name order with `Order.Sorted`.
 - Count the widgets in an order.
 - Hyperion may run two lanes at once.
 - Merge two orders into one, adding the quantities of shared names.
