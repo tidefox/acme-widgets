@@ -12,3 +12,4 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Receipt`: an order as aligned text, with its total.
 - `Merge`: two orders as one, with the quantities of shared names added.
 - `Count`: how many widgets an order holds.
+- `Sorted`: a copy of an order with its lines in name order.
