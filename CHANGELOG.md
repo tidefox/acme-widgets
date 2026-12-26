@@ -1,5 +1,6 @@
 # Changelog
 
+- Show the number of widgets in the Total row of `Order.Receipt`.
 - Find the line of an order with the fewest widgets with `Order.Smallest`.
 - Say in the adapter why Hyperion may run four lanes at once.
 - Keep only the lines of at least a given quantity with `Order.AtLeast`.
