@@ -20,5 +20,6 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Without`: a copy of an order without the line of a given name.
 - `Rename`: a copy of an order with one line under another name.
 - `Largest`: the line of an order with the most widgets, and whether there is one.
+- `Top`: the lines of an order with the most widgets, largest first.
 - `Stats`: the smallest, largest and median quantity of an order, and its number of lines.
 - `Scale`: a copy of an order with every quantity multiplied.
