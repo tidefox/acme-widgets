@@ -10,26 +10,31 @@ import (
 const totalLabel = "Total"
 
 // Receipt returns one row per line of the order, in the order given, with its
-// name, quantity and price, and then a row with the total. Every row ends in a
-// newline.
+// name, quantity and price, and then a row with the number of widgets and the
+// total price. Every row ends in a newline.
 func (o Order) Receipt() (string, error) {
+	// Count goes first: pricing fails long before the count overflows, and
+	// would hide that error.
+	count, err := o.Count()
+	if err != nil {
+		return "", err
+	}
 	prices, total, err := o.price()
 	if err != nil {
 		return "", err
 	}
-	nameWidth, qtyWidth := len(totalLabel), 0
+	// No quantity or price is negative, so each sum is the widest of its column.
+	nameWidth, qtyWidth := len(totalLabel), len(strconv.Itoa(count))
 	for _, item := range o {
 		nameWidth = max(nameWidth, utf8.RuneCountInString(item.Name))
-		qtyWidth = max(qtyWidth, len(strconv.Itoa(item.Qty)))
 	}
-	// No price is negative, so the total is the widest of them.
 	priceWidth := len(amount(total))
 
 	var b strings.Builder
 	for i, item := range o {
 		fmt.Fprintf(&b, "%-*s  %*d  %*s\n", nameWidth, item.Name, qtyWidth, item.Qty, priceWidth, amount(prices[i]))
 	}
-	fmt.Fprintf(&b, "%-*s  %*s  %*s\n", nameWidth, totalLabel, qtyWidth, "", priceWidth, amount(total))
+	fmt.Fprintf(&b, "%-*s  %*d  %*s\n", nameWidth, totalLabel, qtyWidth, count, priceWidth, amount(total))
 	return b.String(), nil
 }
 
