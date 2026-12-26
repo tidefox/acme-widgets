@@ -1,5 +1,6 @@
 # Changelog
 
+- Multiply every quantity of an order with `Order.Scale`.
 - Give one line of an order another name with `Order.Rename`.
 - Say how an order's quantities are spread with `Order.Stats`.
 - List what changed between two orders with `Order.Diff`.
