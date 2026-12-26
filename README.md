@@ -12,6 +12,7 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Total`: the price of an order, in cents.
 - `Receipt`: an order as aligned text, with its total.
 - `Merge`: two orders as one, with the quantities of shared names added.
+- `Split`: an order cut into orders that each hold at most a given number of widgets.
 - `Count`: how many widgets an order holds.
 - `Sorted`: a copy of an order with its lines in name order.
 - `Find`: the line of an order with a given name, and whether there is one.
