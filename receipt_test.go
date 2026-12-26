@@ -9,11 +9,13 @@ func TestReceipt(t *testing.T) {
 	for _, c := range []struct{ text, want string }{
 		{
 			"sprocket 100\nnut 99\n\nbolt 1\n",
-			"sprocket  100  270.00\n" +
+			"sprocket  100  270.00 *\n" +
 				"nut        99  297.00\n" +
 				"bolt        1    3.00\n" +
 				"Total     200  570.00\n",
 		},
+		// Just above the discount quantity.
+		{"nut 101", "nut    101  272.70 *\nTotal  101  272.70\n"},
 		// A sum with more digits than any quantity widens the column.
 		{"nut 6\nbolt 7", "nut     6  18.00\nbolt    7  21.00\nTotal  13  39.00\n"},
 		// A name shorter than "Total", one with a two-byte letter, and no cents.
