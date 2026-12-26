@@ -16,5 +16,6 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Count`: how many widgets an order holds.
 - `Sorted`: a copy of an order with its lines in name order.
 - `Find`: the line of an order with a given name, and whether there is one.
+- `Diff`: the lines added, removed or given another quantity between two orders, compared by name.
 - `Without`: a copy of an order without the line of a given name.
 - `Largest`: the line of an order with the most widgets, and whether there is one.
