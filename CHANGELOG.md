@@ -1,5 +1,6 @@
 # Changelog
 
+- Drop the lines of quantity 0 from an order with `Order.NonEmpty`.
 - List the names of an order's lines with `Order.Names`.
 - Mark each discounted line of `Order.Receipt` with " *".
 - Show the number of widgets in the Total row of `Order.Receipt`.

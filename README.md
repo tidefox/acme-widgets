@@ -26,3 +26,4 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `AtLeast`: a copy of an order with only the lines of at least a given quantity.
 - `Smallest`: the line of an order with the fewest widgets, and whether there is one.
 - `Names`: the names of an order's lines, in the order of the lines.
+- `NonEmpty`: a copy of an order without the lines of quantity 0.
