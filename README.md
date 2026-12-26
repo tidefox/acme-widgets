@@ -19,3 +19,4 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Diff`: the lines added, removed or given another quantity between two orders, compared by name.
 - `Without`: a copy of an order without the line of a given name.
 - `Largest`: the line of an order with the most widgets, and whether there is one.
+- `Stats`: the smallest, largest and median quantity of an order, and its number of lines.

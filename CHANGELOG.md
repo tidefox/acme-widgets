@@ -1,5 +1,6 @@
 # Changelog
 
+- Say how an order's quantities are spread with `Order.Stats`.
 - List what changed between two orders with `Order.Diff`.
 - Cut an order into orders that each hold at most a given number of widgets with `Order.Split`.
 - Write an order back as the text `ParseOrder` reads with `Order.Text`.
