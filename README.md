@@ -28,3 +28,5 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Names`: the names of an order's lines, in the order of the lines.
 - `NonEmpty`: a copy of an order without the lines of quantity 0.
 - `Equal`: whether two orders hold the same lines, in any order.
+- `CSV`: an order written as CSV, with a header row.
+- `ParseCSV`: an order read back from that CSV.
