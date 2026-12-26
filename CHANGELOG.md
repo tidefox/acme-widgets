@@ -1,5 +1,6 @@
 # Changelog
 
+- Write an order back as the text `ParseOrder` reads with `Order.Text`.
 - Find the line of an order with the most widgets with `Order.Largest`.
 - Remove one line from an order by name with `Order.Without`.
 - Find one line of an order by its name with `Order.Find`.
