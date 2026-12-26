@@ -30,3 +30,4 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Equal`: whether two orders hold the same lines, in any order.
 - `CSV`: an order written as CSV, with a header row.
 - `ParseCSV`: an order read back from that CSV.
+- `Pack`: how many boxes of each size hold an order, with the least empty space and then the fewest boxes.
