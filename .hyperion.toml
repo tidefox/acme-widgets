@@ -3,7 +3,7 @@ name      = "acme-widgets"
 board     = "tidefox/3"
 base      = "origin/main"
 worktree  = "../acme-widgets-{slug}"
-max_lanes = 4
+max_lanes = 4 # wide enough for several lanes to edit the same files
 
 [commands]
 verify  = "make verify"
