@@ -1,5 +1,6 @@
 # Changelog
 
+- Pack an order into boxes of given sizes with `Order.Pack`, with the least empty space and then the fewest boxes.
 - Write an order as CSV with `Order.CSV`, and read it back with `ParseCSV`.
 - Say whether two orders hold the same lines, in any order, with `Order.Equal`.
 - Drop the lines of quantity 0 from an order with `Order.NonEmpty`.
