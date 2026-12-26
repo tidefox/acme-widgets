@@ -1,5 +1,6 @@
 # Changelog
 
+- List the names of an order's lines with `Order.Names`.
 - Mark each discounted line of `Order.Receipt` with " *".
 - Show the number of widgets in the Total row of `Order.Receipt`.
 - Find the line of an order with the fewest widgets with `Order.Smallest`.
