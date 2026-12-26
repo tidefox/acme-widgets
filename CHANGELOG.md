@@ -1,5 +1,6 @@
 # Changelog
 
+- Keep only the lines of at least a given quantity with `Order.AtLeast`.
 - List the lines of an order with the most widgets with `Order.Top`.
 - Multiply every quantity of an order with `Order.Scale`.
 - Give one line of an order another name with `Order.Rename`.
