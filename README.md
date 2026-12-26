@@ -24,3 +24,4 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Stats`: the smallest, largest and median quantity of an order, and its number of lines.
 - `Scale`: a copy of an order with every quantity multiplied.
 - `AtLeast`: a copy of an order with only the lines of at least a given quantity.
+- `Smallest`: the line of an order with the fewest widgets, and whether there is one.
