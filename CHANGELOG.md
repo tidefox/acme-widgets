@@ -1,5 +1,6 @@
 # Changelog
 
+- Say whether two orders hold the same lines, in any order, with `Order.Equal`.
 - Drop the lines of quantity 0 from an order with `Order.NonEmpty`.
 - List the names of an order's lines with `Order.Names`.
 - Mark each discounted line of `Order.Receipt` with " *".
