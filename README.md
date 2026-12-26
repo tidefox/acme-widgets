@@ -27,3 +27,4 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Smallest`: the line of an order with the fewest widgets, and whether there is one.
 - `Names`: the names of an order's lines, in the order of the lines.
 - `NonEmpty`: a copy of an order without the lines of quantity 0.
+- `Equal`: whether two orders hold the same lines, in any order.
