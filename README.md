@@ -21,3 +21,4 @@ A burner project for trying Hyperion end to end. Nothing here matters.
 - `Rename`: a copy of an order with one line under another name.
 - `Largest`: the line of an order with the most widgets, and whether there is one.
 - `Stats`: the smallest, largest and median quantity of an order, and its number of lines.
+- `Scale`: a copy of an order with every quantity multiplied.
